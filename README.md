@@ -26,7 +26,6 @@ Do **not** put the evidence documents themselves in GitHub: a GitHub Pages site 
 
 These files are in `Documents\2026\AITSL upload` but not yet in the Drive folder. Upload them, then **Share → Copy link** and paste each link between the quotes after `link:` in `data/portfolio.js`:
 
-- 4.5 Forte 20 Strong Campaign Film – Plan with Consent and Safety Checklist
 
 To add more evidence later, do the same: upload to Drive, copy the link, add an item in `data/portfolio.js`.
 

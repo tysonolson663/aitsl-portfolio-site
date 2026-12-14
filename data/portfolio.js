@@ -294,26 +294,9 @@ window.PORTFOLIO = {
           title: "Use ICT safely, responsibly and ethically",
           descriptor: "Incorporate strategies to promote the safe, responsible and ethical use of ICT in learning and teaching.",
           writeUp:
-            "This evidence demonstrates proficiency in Standard 4.5 through my plan for a student film for Forte Physical Theatre, the boys' contemporary dance company I run, which will be shared publicly online to raise funds for the daCi 2027 conference. Because the performers are minors and the film will be public, the plan builds safe, responsible and ethical use of ICT in from the start, in line with the Department for Education's media consent requirements. Every boy who appears needs Department media consent covering online and fundraising use, with forms translated or explained through an interpreter for EALD families. Boys can opt out of speaking or being identifiable and still be part of the company. Only first names, or no names, appear on screen, with no surnames, suburbs or uniform details. Each boy checks his translated subtitle before it is used, the principal and governing council approve the final cut, comments are moderated on every platform, and only original or licensed music is used.",
+            "This evidence demonstrates proficiency in Standard 4.5 through the Year 9 Dance on Film task, where students film, edit and submit their own dance film. Because students are using cameras and devices to record people, I explicitly taught the class how to use ICT safely, responsibly and ethically before filming began. Students had to ask permission before filming any classmate, and could not film members of the public, so everyone in a film had agreed to be in it. Films were kept on school devices, not personal phones or accounts, and were submitted only through Daymap, the school's secure learning platform, never posted to social media. These expectations follow the Department for Education's requirements for student privacy and media consent and the eSafety Commissioner's guidance on respectful image sharing, and they let students learn digital filmmaking while protecting their own and their peers' privacy.",
           evidence: [
-            { title: "Forte film plan with consent and safety checklist", link: "", image: "images/4-5.jpg" }
-          ]
-        }
-      ]
-    },
-    {
-      number: 5,
-      title: "Assess, provide feedback and report on student learning",
-      focusAreas: [
-        {
-          code: "5.1",
-          title: "Assess student learning",
-          descriptor: "Develop, select and use informal and formal, diagnostic, formative and summative assessment strategies to assess student learning.",
-          writeUp:
-            "This evidence demonstrates proficiency in Standard 5.1 through a Year 10 Dance technique unit that uses a range of assessment strategies. Each lesson has success criteria written as 'I can' statements that build from identifying correct posture and alignment to applying and explaining it independently, so students and I can check progress informally as they go. Formative assessment runs through the unit: regular peer and teacher feedback sessions, students analysing video of their own practice to find strengths and areas to improve, and a draft check in Week 5. The summative task is a technique assessment in Week 9, weighted at 30%, judged against a SOLO Taxonomy rubric for skill development and technique. Black and Wiliam's research shows that using formative information to adjust teaching raises achievement, and the task sheet ends with a learner reflection where students choose the grade they are aiming for and identify the criteria and learning they need to show to reach it.",
-          evidence: [
-            { title: "Year 10 Dance Self-Awareness task sheet and rubric", link: "https://drive.google.com/file/d/1r8MEyQ32lagBJHsCMYAVH2EhHAUW5gy9/view?usp=drive_link", image: "images/5-1a.jpg" },
-            { title: "Year 10 Dance Self-Awareness unit plan", link: "https://drive.google.com/file/d/1J5RlLmnHbCV-mIBvCle7ZUEx-vz7YhRD/view?usp=drive_link", image: "images/5-1b.jpg" }
+            { title: "Year 9 Dance on Film task sheet", link: "https://docs.google.com/document/d/1ET6vk7nZILMojnNVCAzWClcUjGaWCx33/edit?usp=drive_link", image: "images/2-3.jpg" }
           ]
         },
         {
