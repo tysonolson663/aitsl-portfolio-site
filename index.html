@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tyson Olson – AITSL Proficient Teacher Evidence Portfolio</title>
+  <meta name="claude:search" content="A teacher's evidence portfolio against the Australian Professional Standards for Teachers, Graduate to Proficient. Visitors move through seven standards and 37 focus areas, read the standard and a short annotation for each, and open preview images of the evidence documents. Royal blue hero with a gold dancer's floor pathway, wide display type, and evidence thumbnails in ruled rows, like a professional teaching portfolio or registration folio.">
+  <meta name="description" content="Evidence portfolio against the Australian Professional Standards for Teachers, Graduate to Proficient.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="hero">
+    <svg class="path" viewBox="0 0 600 600" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M-10 560 C 90 520, 170 470, 200 400 C 235 315, 120 300, 150 230 C 180 165, 300 210, 320 280 C 340 350, 250 380, 290 440 C 340 510, 470 470, 500 380 C 530 290, 420 230, 470 150 C 510 90, 560 60, 610 40" />
+      <circle cx="200" cy="400" r="7" />
+      <circle cx="320" cy="280" r="7" />
+      <circle cx="500" cy="380" r="7" />
+    </svg>
+    <div class="hero__inner">
+      <p class="hero__kicker">AITSL Proficient Teacher evidence portfolio</p>
+      <h1 id="teacher-name">Evidence portfolio</h1>
+      <p class="hero__role" id="teacher-role"></p>
+      <p class="hero__context" id="context-text"></p>
+      <div class="hero__actions">
+        <a class="btn" id="folder-link" target="_blank" rel="noopener">Open the evidence folder</a>
+        <a class="btn btn--line" href="#standard-1">Start at Standard 1</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="stdnav" aria-label="Standards">
+    <div class="stdnav__inner" id="nav"></div>
+  </nav>
+
+  <main id="main">
+    <p class="access">
+      Full documents are stored on the Department for Education Google Drive. Sign in with a @schools.sa.edu.au account to open them. Preview images on this page are de-identified.
+    </p>
+    <div id="standards"></div>
+  </main>
+
+  <footer class="footer">
+    <p id="footer-text"></p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+    <div class="lightbox__panel">
+      <div class="lightbox__bar">
+        <div>
+          <p class="lightbox__code" id="lb-code"></p>
+          <h3 id="lb-title"></h3>
+        </div>
+        <button class="icon-btn" id="lb-close" aria-label="Close preview">&times;</button>
+      </div>
+      <div class="lightbox__body">
+        <button class="nav-btn nav-btn--prev" id="lb-prev" aria-label="Previous image">&#8249;</button>
+        <img id="lb-img" alt="">
+        <button class="nav-btn nav-btn--next" id="lb-next" aria-label="Next image">&#8250;</button>
+      </div>
+      <div class="lightbox__foot" id="lb-foot"></div>
+    </div>
+  </div>
+
+  <script src="data/portfolio.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
