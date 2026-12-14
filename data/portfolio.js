@@ -381,25 +381,10 @@ window.PORTFOLIO = {
           title: "Apply professional learning and improve student learning",
           descriptor: "Undertake professional learning programs designed to address identified student learning needs.",
           writeUp:
-            "This evidence demonstrates proficiency in Standard 6.4 by applying professional learning on SOLO Taxonomy (Biggs & Collis) in my classroom and evaluating its effect. I used SOLO to design unit structures, assessment rubrics and exit tickets, so students could see the depth of understanding expected and reflect on their own level. My 12-month PDP review records the impact: students showed deeper subject understanding and took more ownership of their learning.",
+            "This evidence demonstrates proficiency in Standard 6.4 by applying professional learning on SOLO Taxonomy with Pam Hook, whose HookED approach uses SOLO's levels (pre-structural to extended abstract) to make the depth of learning visible to students. My students needed a clearer picture of what deeper understanding looks like in the arts, so after the training I created a set of SOLO examples for the key areas of Dance and Drama: elements of dance, choreographic devices, contemporary technique, presenting and performing, developing practices and skills, elements of drama, drama conventions and drama production. Each one sets out what students do at each level, using action verbs such as list, describe, analyse, create and evaluate, with a vocabulary and concept list. I have embedded these into my lesson and unit design, and students use them to self-assess where their work sits and to give peer feedback on what the next level needs. My 12-month PDP review records the impact: students showed deeper subject understanding and took more ownership of their learning.",
           evidence: [
+            { title: "SOLO Taxonomy examples for Dance and Drama", link: "https://drive.google.com/file/d/1U3qPTsRVGssTCp5N6H2Y4-SFnr9cD7AD/view?usp=drive_link", image: "images/6-4b.jpg" },
             { title: "2024 Performance and Development Plan", link: "https://docs.google.com/document/d/1lNoVb68lp6l2GXfZwrGXpkvG-HfIm5Tc/edit?usp=drive_link", image: "images/6-4.jpg" }
-          ]
-        }
-      ]
-    },
-    {
-      number: 7,
-      title: "Engage professionally with colleagues, parents/carers and the community",
-      focusAreas: [
-        {
-          code: "7.1",
-          title: "Meet professional ethics and responsibilities",
-          descriptor: "Meet codes of ethics and conduct established by regulatory authorities, systems and schools.",
-          writeUp:
-            "This evidence demonstrates proficiency in Standard 7.1 by delivering the Department for Education's mandated Keeping Safe: Child Protection Curriculum to my care group, using slides prepared by a colleague. The lesson builds on prior learning about the right to feel safe, risk-taking, and psychological pressure and manipulation. It explores rights and responsibilities in relationships, consent and communication. Following the teacher notes, I used inclusive, age-appropriate language when discussing close relationships. Delivering this sensitive content with care, in line with the Department's Protective Practices for Staff in their Interactions with Children and Young People, reflects my ethical responsibility to protect student wellbeing.",
-          evidence: [
-            { title: "Keeping Safe: CPC – Consent and Relationships lesson", link: "https://drive.google.com/file/d/1TKRjd0WvTBnSPS76ZxGm5jhwslCLjjG8/view?usp=drive_link", image: "images/7-1.jpg" }
           ]
         },
         {
